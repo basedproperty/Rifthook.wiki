@@ -1,4 +1,5 @@
 Parent: RifthookAPI
+
 Table that contains information about the Rifthook user.
 
 1. **Username:** The Rifthook username of the user
